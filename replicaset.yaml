@@ -16,6 +16,6 @@ spec:
 
     spec:
       containers:
-      - name: pod-nginx
+      - name: busybox-container
         image: busybox
         command: ["sleep", "3600"] 
