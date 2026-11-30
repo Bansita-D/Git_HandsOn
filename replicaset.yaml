@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: busybox-rs
+spec:
+  replicas: 3
+
+  selector:
+    matchLabels:
+      app: busybox
+
+  template:
+    metadata:
+      labels:
+        app: busybox
+
+    spec:
+      containers:
+      - name: pod-nginx
+        image: busybox
+        command: ["sleep", "3600"] 
