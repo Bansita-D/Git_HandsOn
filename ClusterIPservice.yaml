@@ -4,9 +4,10 @@ metadata:
   name: ClusterIP-Service
 spec:
   selector:
-    app: busybox
+    app: nginx
 ports:
 - protocol: TCP
-  port: 
-  targetPort: 
+  port: 80
+  targetPort: 80
 type: ClusterIP
+
