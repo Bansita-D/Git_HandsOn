@@ -3,7 +3,7 @@ kind: Pod
 metadata:
   name: pod-nginx
   labels:
-    app: busybox
+    app: nginx
 spec:
   containers:
   - name: nginx-container
