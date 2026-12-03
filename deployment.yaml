@@ -15,4 +15,3 @@ spec:
       containers:
       - name: nginx-container
         image: nginx
-        command: ["sleep", "3600"]
