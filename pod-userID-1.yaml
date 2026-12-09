@@ -10,5 +10,6 @@ spec:
     runAsUser: 1
 
   containers:
-  - name: nginx
-    image: nginx
+  - name: busybox-u1
+    image: busybox
+    command: ["sleep", "3600"]
